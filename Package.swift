@@ -18,7 +18,7 @@ let package = Package(
   dependencies: [
     .package(url: "https://github.com/ml-explore/mlx-swift", exact: "0.30.2"),
     // .package(url: "https://github.com/mlalma/eSpeakNGSwift", from: "1.0.1"),
-    .package(url: "https://github.com/kolbeypruitt/MisakiSwift", branch: "fix/spm-codesign-flatten"),
+    .package(url: "https://github.com/kolbeypruitt/MisakiSwift", revision: "89b5045e541dfc68eb1275d20f5f8a7228ac700c"),
     .package(url: "https://github.com/mlalma/MLXUtilsLibrary.git", exact: "0.0.6")
   ],
   targets: [
